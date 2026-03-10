@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environment
+venv/
+.env
+
+# AWS IoT certificates (if you don't want to commit them)
+certs/
+
+# VSCode
+.vscode/
